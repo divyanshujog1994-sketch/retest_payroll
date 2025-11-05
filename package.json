@@ -1,0 +1,31 @@
+{
+  "name": "payroll-backend",
+  "version": "1.0.0",
+  "description": "Backend for payroll management app with Razorpay and WhatsApp integration",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "jest"
+  },
+  "keywords": ["payroll", "razorpay", "whatsapp", "mobile-backend"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^8.0.3",
+    "dotenv": "^16.3.1",
+    "razorpay": "^2.9.2",
+    "pdfkit": "^0.13.0",
+    "axios": "^1.6.2",
+    "cors": "^2.8.5",
+    "helmet": "^7.1.0",
+    "express-validator": "^7.0.1",
+    "moment": "^2.29.4",
+    "twilio": "^4.19.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2",
+    "jest": "^29.7.0"
+  }
+}
